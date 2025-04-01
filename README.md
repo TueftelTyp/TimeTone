@@ -5,3 +5,6 @@ Perfect, among other things, for the Internet radio in the office, which should 
 
 ## How to use:
 ![manual](https://github.com/TueftelTyp/TimeTone/blob/main/manual.png "manual")
+---
+---
+*[Source of interface icons](https://icons8.de/icons "Source of interface icons")*
